@@ -1,4 +1,4 @@
-Quando se baixa ou se copia para o computador um arquivo executável Java, pode-se ver este erro caso não se tenha o devido cuidado:
+Quando se tenta executar um programa Java recém-baixado ou copiado para o computador, pode-se ver este erro caso não se tenha o devido cuidado:
 
 ![Erro!](https://github.com/renanrms/lipe-manutencao/blob/master/wiki-dados/erro_bit_executavel.png)
 
