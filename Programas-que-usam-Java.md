@@ -1,6 +1,6 @@
 Quando se baixa ou se copia para o computador um arquivo executável Java, pode-se ver este erro caso não se tenha o devido cuidado:
 
-![Erro!](https://github.com/renanrms/lipe-manutencao/blob/master/Captura_erro_bit_executavel.png)
+![Erro!](https://github.com/renanrms/lipe-manutencao/blob/master/wiki-dados/erro_bit_executavel.png)
 
 O erro fica mais ou menos explicado na imagem: O arquivo não está marcado como executável e, por isso, não é permitido executá-lo por uma questão de segurança.
 
