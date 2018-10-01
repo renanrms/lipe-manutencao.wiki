@@ -14,9 +14,9 @@ A seguir estão os softwares, com o nome dos pacotes que devem ser baixados ao l
 * Xlogo: http://projetologo.webs.com/xlogo.html
     * Baixar versão mais atual: 0.9.96.
     * Atentar para as recomendações sobre [programas que usam Java](https://github.com/renanrms/lipe-manutencao/wiki/Programas-que-usam-Java).
-* PhET: https://phet.colorado.edu/pt_BR/offline-access
-    * Apesar de existirem instaladores nesta página que oferecem um bom meio de acesso às simulações, este só existe em Inglês. Então deve-se clicar em "Desktop/Laptop Computer" e baixar cada simulação separadamente seguindo uma ordem de preferência com relação à versão: primeiro **HTML5**, depois **Java** e, por último, **Flash**. Tudo deve ser posto em uma pasta na área de trabalho.
-    * Atentar para as recomendações sobre [programas que usam Java](https://github.com/renanrms/lipe-manutencao/wiki/Programas-que-usam-Java).
+* PhET: https://bayes.colorado.edu/dev/multi-language-installer/pt_BR-en_2018-06-02/
+    * Atualmente a melhor forma de instalar o PhET é baixar o instalador com atividades para o sistema desejado em português no link acima, disponibilizado de forma excepcional. Este oferece uma experiência de uso exatamente como a do site, porém offline.
+    * Caso haja algum problema com esse link e seja necessário baixar o software, pode-se baixá-lo no [site oficial](https://phet.colorado.edu/pt_BR/offline-access). Mas, apesar de existir o instalador completo nesta página, este só existe em Inglês. Então deve-se clicar em "Desktop/Laptop Computer" e baixar cada simulação separadamente seguindo uma ordem de preferência com relação à versão: primeiro **HTML5**, depois **Java** e, por último, **Flash**. Tudo deve ser posto em uma pasta na área de trabalho. Nesse caso, atentar para as recomendações sobre [programas que usam Java](https://github.com/renanrms/lipe-manutencao/wiki/Programas-que-usam-Java).
 
 #### Softwares Básicos
 * Wine: wine-stable (lubuntu) | wine (ubuntu/mint)
