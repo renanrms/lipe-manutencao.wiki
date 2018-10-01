@@ -20,15 +20,17 @@ A seguir estão os softwares, com o nome dos pacotes que devem ser baixados ao l
     * Caso haja algum problema com esse link e seja necessário baixar o software, pode-se baixá-lo no [site oficial](https://phet.colorado.edu/pt_BR/offline-access). Mas, apesar de existir o instalador completo nesta página, este só existe em Inglês. Então deve-se clicar em "Desktop/Laptop Computer" e baixar cada simulação separadamente seguindo uma ordem de preferência com relação à versão: primeiro **HTML5**, depois **Java** e, por último, **Flash**. Tudo deve ser posto em uma pasta na área de trabalho. Nesse caso, atentar para as recomendações sobre [programas que usam Java](https://github.com/renanrms/lipe-manutencao/wiki/Programas-que-usam-Java).
 
 #### Softwares Básicos
-* Wine: wine-stable (lubuntu) | wine (ubuntu/mint)
-* Java: default-jre icedtea-netx
+* Wine: wine-stable ou wine
+* Java: default-jre e icedtea-netx
 * VLC: vlc
 * gedit: gedit
 * Vim: vim
+* Synaptic: synaptic
 * Flash: adobe-flashplugin (lubuntu)
     * É preciso habilitar no Firefox em Menu > Plugins > Shockwave Flash ou, simplesmente, o endereço "about:addons", clicando depois em Shockwave Flash.
 * LibreOffice: libreoffice
-    * No caso de alguns sistemas como mint 17 que vem com a versão anterior à estável, adicionar o repositório do LibrOeffice (ppa:libreoffice/ppa) e fazer update dos repositórios antes de instalar.
+    * No caso de alguns sistemas como mint 17 que vem com a versão anterior à estável atual, adicionar o repositório do LibreOffice (ppa:libreoffice/ppa) e fazer update dos repositórios antes de instalar.
+* Tradução pt-br para o Libreoffice: libreoffice-l10n-pt-br e libreoffice-help-pt-br
 
 #### Softwares para Programação
 * IDLE Python 3: idle3
