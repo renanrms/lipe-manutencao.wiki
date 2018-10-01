@@ -22,15 +22,16 @@ A seguir estão os softwares, com o nome dos pacotes que devem ser baixados ao l
 ### Softwares Básicos
 * **Wine**: wine-stable _ou_ wine
 * **Java**: default-jre _e_ icedtea-netx
-* **VLC**: vlc
 * **gedit**: gedit
+* **VLC**: vlc
 * **Vim**: vim
-* **Synaptic**: synaptic
 * **Flash**: adobe-flashplugin _(lubuntu)_
     * É preciso habilitar no Firefox em Menu > Plugins > Shockwave Flash ou, simplesmente, o endereço "about:addons", clicando depois em Shockwave Flash.
 * **LibreOffice**: libreoffice
     * No caso de alguns sistemas como mint 17 que vem com a versão anterior à estável atual, adicionar o repositório do LibreOffice (ppa:libreoffice/ppa) e fazer update dos repositórios antes de instalar.
 * **Tradução pt-br para o Libreoffice**: libreoffice-l10n-pt-br _e_ libreoffice-help-pt-br
+* **Synaptic**: synaptic
+* **Gparted**: gparted
 
 ### Softwares para Programação
 * **IDLE Python 3**: idle3
