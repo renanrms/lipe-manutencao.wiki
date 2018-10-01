@@ -9,6 +9,7 @@ A seguir estão os softwares, com o nome dos pacotes que devem ser baixados ao l
 * TuxType: tuxtype
 * Scratch: scratch
 * Jclic: jclic
+* Squeak: squeak-vm
 * HagáQuê: www.atividadeseducativas.com.br/atividades/10982_hq1.05_install.rar
     * Antes de instalar este, é preciso que o Wine já esteja instalado, pois é um programa Windows.
 * Xlogo: http://projetologo.webs.com/xlogo.html
