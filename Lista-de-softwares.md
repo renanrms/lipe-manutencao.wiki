@@ -24,6 +24,7 @@ A seguir estão os softwares, com o nome dos pacotes que devem ser baixados ao l
 * Java: default-jre icedtea-netx
 * VLC: vlc
 * gedit: gedit
+* Vim: vim
 * Flash: adobe-flashplugin (lubuntu)
     * É preciso habilitar no Firefox em Menu > Plugins > Shockwave Flash ou, simplesmente, o endereço "about:addons", clicando depois em Shockwave Flash.
 * LibreOffice: libreoffice
